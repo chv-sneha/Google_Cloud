@@ -1,9 +1,4 @@
 # Knowledge Check – Cymbal Superstore (Associate Cloud Engineer)
-
-**Score:** 100%  
-**Passing Score:** 50%  
-**Result:** Passed
-
 ---
 
 ## 1. Globally Available Relational Database
